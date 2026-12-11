@@ -3,8 +3,8 @@
 class Xcmutate < Formula
   desc "Diff-driven mutation testing for Swift and Xcode projects"
   homepage "https://github.com/RyoHirota68/xcmutate"
-  url "https://github.com/RyoHirota68/xcmutate/releases/download/v0.17.0/xcmutate-0.17.0-macos-universal.tar.gz"
-  sha256 "2f1f9ac9fa2033aa571d2e40f1a08f183b4c786a176fabb21f7e3d8357a00cad"
+  url "https://github.com/RyoHirota68/xcmutate/releases/download/v0.18.0/xcmutate-0.18.0-macos-universal.tar.gz"
+  sha256 "5a3e127863a710ba1efeb0043e50da5f9f4d6403d3038e0e674e3c95115fcbfc"
   license "MIT"
 
   # `brew install --HEAD xcmutate` builds from the sources (several minutes: swift-syntax).
